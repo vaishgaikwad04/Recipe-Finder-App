@@ -18,15 +18,7 @@ const Favroute = () => {
 
   return (
     <div className="max-w-6xl mx-auto p-6 mt-6 font-sans">
-      {/* Back Button on Left */}
-      <div className="mb-6">
-        <Link
-          to="/"
-          className="inline-block mb-6 text-[#fc6052ff] font-medium hover:underline"
-        >
-          ← Back to Recipes
-        </Link>
-      </div>
+
 
       {/* Title */}
       <h1 className="text-3xl font-bold text-[#fc6052ff] mb-6">
@@ -75,6 +67,15 @@ const Favroute = () => {
           ))}
         </div>
       )}
+            {/* Back Button on Left */}
+      <div className="mb-6">
+        <Link
+          to="/"
+          className="inline-block mt-24 text-[#fc6052ff] font-medium hover:underline"
+        >
+          ← Back to Recipes
+        </Link>
+      </div>
     </div>
   );
 };

@@ -111,6 +111,10 @@ const Recipe = () => {
             </Link>
 
             <div className="p-4">
+              <Link
+              to={`/recipe/${recipe.idMeal}`}
+              className="no-underline text-inherit"
+            >
               <div className="flex justify-between items-center mb-2">
                 <h3 className="text-[#fc6052ff] text-lg font-semibold mb-2">
                   {recipe.strMeal}
@@ -121,6 +125,7 @@ const Recipe = () => {
                   <CgPentagonUp size={30} color="#fc6052ff" />
                 </button>
               </div>
+              </Link>
 
               <p className="text-gray-600 text-sm line-clamp-3">
                 {recipe.strInstructions}
